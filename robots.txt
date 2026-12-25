@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://trim-rxx.onrender.com/sitemap.xml
